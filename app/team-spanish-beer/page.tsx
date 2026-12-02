@@ -66,12 +66,9 @@ export default function TeamSpanishBeer() {
             className="pointer-events-none absolute inset-x-0 top-0 h-1/2 bg-[radial-gradient(60%_60%_at_50%_0%,rgba(249,115,22,0.14),transparent_70%)]"
           />
 
-          <div className="relative mx-auto max-w-5xl px-6 pt-16 pb-24 sm:pt-20">
+          <div className="relative mx-auto max-w-5xl px-6 pt-16 pb-8 sm:pt-20">
             <div className="tsb-hero-fade text-center">
-              <span className="inline-block text-xs font-semibold uppercase tracking-[0.25em] text-orange-400/90">
-                The Other Side of MS
-              </span>
-              <h1 className="mt-4 text-balance text-4xl font-semibold leading-[1.1] tracking-tight text-white sm:text-5xl lg:text-6xl">
+              <h1 className="text-balance text-4xl font-semibold leading-[1.1] tracking-tight text-white sm:text-5xl lg:text-6xl">
                 TEA<span className="text-orange-500">M</span> <span className="text-orange-500">S</span>PANISH BEER
               </h1>
               <p className="mx-auto mt-6 max-w-xl text-pretty text-base leading-relaxed text-neutral-400 sm:text-lg">
@@ -81,7 +78,7 @@ export default function TeamSpanishBeer() {
             </div>
 
             {/* Focal image — black background blends into the page via screen blend + edge fade */}
-            <figure className="tsb-hero-image-fade tsb-hero-image relative mx-auto mt-12 w-full max-w-3xl -mb-12">
+            <figure className="tsb-hero-image-fade tsb-hero-image relative mx-auto mt-10 w-full max-w-3xl">
               <img
                 src="/images/cts-2026-12.jpg"
                 alt="Team Spanish Beer cyclists celebrating together in their team jerseys at Bike MS: Cycle to the Shore 2026"
@@ -91,10 +88,10 @@ export default function TeamSpanishBeer() {
           </div>
         </section>
 
-        <div className="container mx-auto px-4 pt-16 pb-6">
+        <div className="container mx-auto px-4 pt-8 pb-6">
           <div className="max-w-4xl mx-auto space-y-6">
             {/* Our Mission Section */}
-            <section className="py-6">
+            <section>
               <div className="container mx-auto px-4">
                 <h2 className="text-3xl font-bold text-primary mb-4">Team Spanish Beer</h2>
                 <div className="prose max-w-none">
@@ -117,14 +114,11 @@ export default function TeamSpanishBeer() {
               </div>
             </section>
 
-            <section id="donate" className="py-4 scroll-mt-28">
+            <section id="donate" className="pb-4 scroll-mt-28">
               <div className="container mx-auto px-4">
                 {/* Featured Ride */}
                 <div className="max-w-2xl mx-auto">
-                  <h2 className="text-2xl md:text-3xl font-bold text-primary mb-2 text-center">Our Home Ride</h2>
-                  <p className="text-gray-600 text-center mb-6 leading-relaxed">
-                    Save the date: Oct. 2/3, 2027, Bike MS: Cycle to the Shore. More details to come...
-                  </p>
+                  <h2 className="text-2xl md:text-3xl font-bold text-primary mb-6 text-center">Photos from 2026 Bike MS Events</h2>
 
                   <div className="mb-8 grid grid-cols-1 gap-6 sm:grid-cols-2">
                     <TsbPhotoAlbum
