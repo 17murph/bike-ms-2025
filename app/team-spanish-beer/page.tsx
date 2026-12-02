@@ -9,7 +9,6 @@ import { Bike, Heart, Users, ExternalLink, MapPin, Calendar, Info } from 'lucide
 import { useEffect } from "react"
 import { BackToTopButton } from "@/components/back-to-top-button"
 import { SocialMediaLinks } from "@/components/social-media-links"
-import { TeamSpanishBeerPassport } from "@/components/team-spanish-beer-passport"
 import { TsbPhotoAlbum } from "@/components/tsb-photo-album"
 
 export default function TeamSpanishBeer() {
@@ -73,8 +72,7 @@ export default function TeamSpanishBeer() {
                 The Other Side of MS
               </span>
               <h1 className="mt-4 text-balance text-4xl font-semibold leading-[1.1] tracking-tight text-white sm:text-5xl lg:text-6xl">
-                Team Spanish Beer
-                <span className="mt-2 block text-orange-500">Passport Cyclists</span>
+                TEA<span className="text-orange-500">M</span> <span className="text-orange-500">S</span>PANISH BEER
               </h1>
               <p className="mx-auto mt-6 max-w-xl text-pretty text-base leading-relaxed text-neutral-400 sm:text-lg">
                 Riding together across the country to end MS — 100% of every donation goes directly to the National
@@ -85,9 +83,9 @@ export default function TeamSpanishBeer() {
             {/* Focal image — black background blends into the page via screen blend + edge fade */}
             <figure className="tsb-hero-image-fade tsb-hero-image relative mx-auto mt-12 w-full max-w-3xl -mb-12">
               <img
-                src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/TSB-ObbAELza6xA9Fd1zUOtfe2INuszMBc.jpg"
-                alt="Team Spanish Beer cyclists in their team jerseys"
-                className="block w-full object-cover mix-blend-screen"
+                src="/images/cts-2026-12.jpg"
+                alt="Team Spanish Beer cyclists celebrating together in their team jerseys at Bike MS: Cycle to the Shore 2026"
+                className="block w-full object-cover"
               />
             </figure>
           </div>
@@ -119,19 +117,14 @@ export default function TeamSpanishBeer() {
               </div>
             </section>
 
-            <div id="donate" className="-mt-8 scroll-mt-28">
-              <TeamSpanishBeerPassport />
-            </div>
-
-            <section className="py-4">
+            <section id="donate" className="py-4 scroll-mt-28">
               <div className="container mx-auto px-4">
                 {/* Featured Ride */}
                 <div className="max-w-2xl mx-auto">
                   <h2 className="text-2xl md:text-3xl font-bold text-primary mb-2 text-center">Our Home Ride</h2>
                   <p className="text-gray-600 text-center mb-6 leading-relaxed">
-  Bike MS: Cycle to the Shore is our home ride. Photos and videos from this year&apos;s ride, Oct. 3/4,
-  2026 - Daytona.
-  </p>
+                    Save the date: Oct. 2/3, 2027, Bike MS: Cycle to the Shore. More details to come...
+                  </p>
 
                   <div className="mb-8 grid grid-cols-1 gap-6 sm:grid-cols-2">
                     <TsbPhotoAlbum
@@ -386,20 +379,15 @@ export default function TeamSpanishBeer() {
                           <Calendar className="w-5 h-5 text-blue-500 flex-shrink-0" />
                           <div>
                             <p className="text-xs font-medium uppercase tracking-wide text-gray-500">Date</p>
-                            <p className="font-semibold text-gray-800">Oct 3/4, 2026</p>
+                            <p className="font-semibold text-gray-800">Oct 2/3, 2027</p>
                           </div>
                         </div>
                       </div>
                       <div className="mt-6 flex flex-col sm:flex-row items-center justify-center gap-3">
-                        <a
-                          href="https://events.nationalmssociety.org/2776"
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="inline-flex items-center justify-center gap-2 px-5 py-2.5 bg-blue-500 text-white rounded-md hover:bg-blue-600 transition-all duration-300 font-medium shadow-sm hover:shadow-md w-full sm:w-auto"
-                        >
-                          <ExternalLink className="w-5 h-5" />
-                          <span>Event Details</span>
-                        </a>
+                        <p className="inline-flex items-center justify-center gap-2 px-5 py-2.5 bg-gray-100 text-gray-700 rounded-md font-medium w-full sm:w-auto">
+                          <Calendar className="w-5 h-5" aria-hidden="true" />
+                          <span>Event Details Coming Soon</span>
+                        </p>
                       </div>
                     </div>
                   </div>
