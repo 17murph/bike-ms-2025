@@ -191,6 +191,98 @@ export default function TeamSpanishBeer() {
                           caption: "Andrew and Selena crossing the Day 1 finish",
                           positionClassName: "object-[center_70%]",
                         },
+                        {
+                          src: "/images/cts-2026-12.jpg",
+                          alt: "Large group of Team Spanish Beer riders cheering and giving thumbs up at dawn before the ride",
+                          caption: "Bike MS: Cycle to the Shore 2026 Team Spanish Beer",
+                        },
+                        {
+                          src: "/images/cts-2026-16.jpg",
+                          alt: "Team Spanish Beer rider laughing with teammates near the orange start arch",
+                          caption: "Bike MS: Cycle to the Shore 2026 Team Spanish Beer",
+                        },
+                        {
+                          src: "/images/cts-2026-10.jpg",
+                          alt: "Team Spanish Beer rider speaking into a microphone to a crowd of cyclists",
+                          caption: "Bike MS: Cycle to the Shore 2026 Team Spanish Beer",
+                          showFullPhoto: true,
+                        },
+                        {
+                          src: "/images/cts-2026-11.jpg",
+                          alt: "Team Spanish Beer rider with an orange bike being interviewed by a TV news reporter",
+                          caption: "Bike MS: Cycle to the Shore 2026 Team Spanish Beer",
+                        },
+                        {
+                          src: "/images/cts-2026-9.jpg",
+                          alt: "Team Spanish Beer riders rolling out past the blue start arch",
+                          caption: "Bike MS: Cycle to the Shore 2026 Team Spanish Beer",
+                        },
+                        {
+                          src: "/images/cts-2026-18.jpg",
+                          alt: "Team Spanish Beer riders leaving the start area alongside other cyclists",
+                          caption: "Bike MS: Cycle to the Shore 2026 Team Spanish Beer",
+                          showFullPhoto: true,
+                        },
+                        {
+                          src: "/images/cts-2026-17.jpg",
+                          alt: "Four Team Spanish Beer riders cycling along a sidewalk lined with palm trees",
+                          caption: "Bike MS: Cycle to the Shore 2026 Team Spanish Beer",
+                        },
+                        {
+                          src: "/images/cts-2026-3.jpg",
+                          alt: "Line of Team Spanish Beer riders crossing the Bridge of Lions in St. Augustine",
+                          caption: "Bike MS: Cycle to the Shore 2026 Team Spanish Beer",
+                        },
+                        {
+                          src: "/images/cts-2026-matt-thompson.jpg",
+                          alt: "Team Spanish Beer rider waving to the camera while crossing the Bridge of Lions",
+                          caption: "Bike MS: Cycle to the Shore 2026 Team Spanish Beer",
+                        },
+                        {
+                          src: "/images/cts-2026-4.jpg",
+                          alt: "Two Team Spanish Beer riders on the bridge, one pointing and laughing and one waving",
+                          caption: "Bike MS: Cycle to the Shore 2026 Team Spanish Beer",
+                        },
+                        {
+                          src: "/images/cts-2026-6.jpg",
+                          alt: "Two Team Spanish Beer riders on the bridge, one flashing a peace sign",
+                          caption: "Bike MS: Cycle to the Shore 2026 Team Spanish Beer",
+                        },
+                        {
+                          src: "/images/cts-2026-5.jpg",
+                          alt: "Smiling Team Spanish Beer rider giving a thumbs up on the bridge",
+                          caption: "Bike MS: Cycle to the Shore 2026 Team Spanish Beer",
+                          showFullPhoto: true,
+                        },
+                        {
+                          src: "/images/cts-2026-7.jpg",
+                          alt: "Team Spanish Beer rider in a yellow helmet grinning while riding over the bridge",
+                          caption: "Bike MS: Cycle to the Shore 2026 Team Spanish Beer",
+                          showFullPhoto: true,
+                        },
+                        {
+                          src: "/images/cts-2026-8.jpg",
+                          alt: "Team Spanish Beer rider in a button-up team jersey riding over the bridge",
+                          caption: "Bike MS: Cycle to the Shore 2026 Team Spanish Beer",
+                          showFullPhoto: true,
+                        },
+                        {
+                          src: "/images/cts-2026-13.jpg",
+                          alt: "Three smiling Team Spanish Beer riders approaching the finish",
+                          caption: "Bike MS: Cycle to the Shore 2026 Team Spanish Beer",
+                        },
+                        {
+                          src: "/images/cts-2026-15.jpg",
+                          alt: "Team Spanish Beer rider smiling as he rides past the Bike MS finish banner",
+                          caption: "Bike MS: Cycle to the Shore 2026 Team Spanish Beer",
+                          showFullPhoto: true,
+                        },
+                        {
+                          src: "/images/cts-2026-14.jpg",
+                          alt: "Team Spanish Beer rider cheering and waving a towel overhead as she reaches the finish",
+                          caption: "Bike MS: Cycle to the Shore 2026 Team Spanish Beer",
+                          showFullPhoto: true,
+                        },
                       ]}
                     />
                     <TsbPhotoAlbum
