@@ -10,7 +10,7 @@ import { useEffect } from "react"
 import { BackToTopButton } from "@/components/back-to-top-button"
 import { SocialMediaLinks } from "@/components/social-media-links"
 import { TeamSpanishBeerPassport } from "@/components/team-spanish-beer-passport"
-import { TsbPhotoCard } from "@/components/tsb-photo-card"
+import { TsbPhotoAlbum } from "@/components/tsb-photo-album"
 
 export default function TeamSpanishBeer() {
   // Set metadata via useEffect to avoid server-side rendering issues
@@ -133,15 +133,103 @@ export default function TeamSpanishBeer() {
   2026 - Daytona.
   </p>
 
-                  <TsbPhotoCard
-                    src="/images/tsb-lifeguards-enhanced.jpg"
-                    alt="Team Spanish Beer cyclists in blue jerseys with their bikes, posing alongside Flagler Beach Rescue lifeguards in red on a beach boardwalk"
-                    caption="Part of Team Spanish Beer with the Flagler Beach Rescue Lifeguards"
-                    label="Flagler Beach"
-                    aspectClassName="aspect-[3/2]"
-                    eager
-                    className="mb-8"
-                  />
+                  <div className="mb-8 grid grid-cols-1 gap-6 sm:grid-cols-2">
+                    <TsbPhotoAlbum
+                      title="Bike MS: Cycle to the Shore 2026"
+                      cover={{
+                        src: "/images/tsb-finish-day-2.jpg",
+                        alt: "Team Spanish Beer riders wearing finisher medals and cheering in front of the Bike MS finish arch",
+                        caption: "Team Spanish Beer at the Day 2 finish",
+                      }}
+                      photos={[
+                        {
+                          src: "/images/tsb-finish-day-2.jpg",
+                          alt: "Team Spanish Beer riders wearing finisher medals and cheering in front of the Bike MS finish arch",
+                          caption: "Team Spanish Beer at the Day 2 finish",
+                        },
+                        {
+                          src: "/images/tsb-marineland-start-2026.jpg",
+                          alt: "Eleven Team Spanish Beer riders in matching blue jerseys posing with their bikes under palm trees at the Marineland start",
+                          caption: "Team Spanish Beer, Marineland Start",
+                        },
+                        {
+                          src: "/images/tsb-lifeguards-enhanced.jpg",
+                          alt: "Team Spanish Beer cyclists in blue jerseys with their bikes, posing alongside Flagler Beach Rescue lifeguards in red on a beach boardwalk",
+                          caption: "Part of Team Spanish Beer with the Flagler Beach Rescue Lifeguards",
+                        },
+                        {
+                          src: "/images/casey-curt-day-2.jpg",
+                          alt: "Casey in a Team Spanish Beer jersey and Curt in a Bike MS Passport Club jersey smiling on a beach boardwalk at sunrise",
+                          caption: "Casey and Curt before the start of Day 2",
+                        },
+                        {
+                          src: "/images/selena-curt-enhanced.jpg",
+                          alt: "Selena in an I Ride with MS Team Spanish Beer jersey high-fiving Curt as they ride their bikes toward the finish",
+                          caption: "Selena and Curt (both \"I Ride with MS\" cyclists) cross Day 1. Curt is also a Passport cyclist from Wisconsin.",
+                          positionClassName: "object-[center_35%]",
+                        },
+                        {
+                          src: "/images/tsb-crosses-finish-day-1-enhanced.jpg",
+                          alt: "Team Spanish Beer riders in blue jerseys cycling along the beach boardwalk toward the Day 1 finish",
+                          caption: "Team Spanish Beer Crosses Finish Line Day 1",
+                        },
+                        {
+                          src: "/images/tsb-finish-day-1.jpg",
+                          alt: "A young girl high-fives a Team Spanish Beer rider as the team rides along the beach boardwalk to the finish",
+  caption: "Team Spanish Beer crossing the Day 1 finish",
+  showFullPhoto: true,
+                        },
+                        {
+                          src: "/images/curt-selena-finish-day-1.jpg",
+                          alt: "Curt pumping his fist and Selena smiling on her orange bike as they ride away from the Bike MS arch",
+  caption: "Curt and Selena crossing the Day 1 finish",
+  showFullPhoto: true,
+                        },
+                        {
+                          src: "/images/andrew-selena-finish-day-1.jpg",
+                          alt: "Andrew in a yellow helmet leads Selena, who waves from her orange bike, along the beach boardwalk",
+                          caption: "Andrew and Selena crossing the Day 1 finish",
+                          positionClassName: "object-[center_70%]",
+                        },
+                      ]}
+                    />
+                    <TsbPhotoAlbum
+                      title="Bike MS: Boston 2026"
+                      cover={{
+                        src: "/images/boston-3.jpeg",
+                        alt: "Six Team Spanish Beer riders in team jerseys posing in front of a blue Bike MS banner",
+                        caption: "Boston Bike MS 2026",
+                      }}
+                      photos={[
+                        {
+                          src: "/images/boston-3.jpeg",
+                          alt: "Six Team Spanish Beer riders in team jerseys posing in front of a blue Bike MS banner",
+                          caption: "Boston Bike MS 2026",
+                        },
+                        {
+                          src: "/images/boston-1.jpg",
+                          alt: "Seven team members in casual clothes smiling on the deck of a boat with the ocean behind them",
+                          caption: "Boston Bike MS 2026",
+                        },
+                        {
+                          src: "/images/boston-2.jpeg",
+                          alt: "Seven riders in matching blue jerseys wearing finisher medals outdoors",
+                          caption: "Boston Bike MS 2026",
+                          positionClassName: "object-[center_40%]",
+                        },
+                        {
+                          src: "/images/boston-4.jpeg",
+                          alt: "Riders lined up at the start arch in bright morning sun, one wearing a Spanish Beer jersey",
+                          caption: "Boston Bike MS 2026",
+                        },
+                        {
+                          src: "/images/boston-5.jpeg",
+                          alt: "Group selfie of the team in a crowded bar, one member wearing a Red Sox jersey",
+                          caption: "Boston Bike MS 2026",
+                        },
+                      ]}
+                    />
+                  </div>
 
                   <div className="mb-8 grid grid-cols-1 gap-6 sm:grid-cols-2">
                     {[
@@ -165,68 +253,6 @@ export default function TeamSpanishBeer() {
                           <span className="text-sm leading-relaxed text-gray-800">{video.title}</span>
                         </figcaption>
                       </figure>
-                    ))}
-                  </div>
-
-                  <div className="mb-8 grid grid-cols-1 gap-6 sm:grid-cols-2">
-                    <TsbPhotoCard
-                      src="/images/casey-curt-day-2.jpg"
-                      alt="Casey in a Team Spanish Beer jersey and Curt in a Bike MS Passport Club jersey smiling on a beach boardwalk at sunrise"
-                      caption="Casey and Curt before the start of Day 2"
-                      label="Day 2"
-                    />
-                    <TsbPhotoCard
-                      src="/images/selena-curt-enhanced.jpg"
-                      alt="Selena in an I Ride with MS Team Spanish Beer jersey high-fiving Curt as they ride their bikes toward the finish"
-                      caption={"Selena and Curt (both \"I Ride with MS\" cyclists) cross Day 1. Curt is also a Passport cyclist from Wisconsin."}
-                      label="Day 1"
-                      positionClassName="object-[center_35%]"
-                    />
-                  </div>
-
-                  <div className="mb-8 grid grid-cols-1 gap-6 sm:grid-cols-2">
-                    <TsbPhotoCard
-                      src="/images/tsb-crosses-finish-day-1-enhanced.jpg"
-                      alt="Team Spanish Beer riders in blue jerseys cycling along the beach boardwalk toward the Day 1 finish"
-                      caption="Team Spanish Beer Crosses Finish Line Day 1"
-                      label="Day 1"
-                    />
-                    <TsbPhotoCard
-                      src="/images/tsb-finish-day-2.jpg"
-                      alt="Team Spanish Beer riders wearing finisher medals and cheering in front of the Bike MS finish arch"
-                      caption="Team Spanish Beer at the Day 2 finish"
-                      label="Day 2"
-                    />
-                  </div>
-
-
-                  <div className="mb-8 grid grid-cols-1 gap-6 sm:grid-cols-3">
-                    {[
-                      {
-                        src: "/images/tsb-finish-day-1.jpg",
-                        alt: "A young girl high-fives a Team Spanish Beer rider as the team rides along the beach boardwalk to the finish",
-                        caption: "Team Spanish Beer crossing the Day 1 finish",
-                      },
-                      {
-                        src: "/images/curt-selena-finish-day-1.jpg",
-                        alt: "Curt pumping his fist and Selena smiling on her orange bike as they ride away from the Bike MS arch",
-                        caption: "Curt and Selena crossing the Day 1 finish",
-                      },
-                      {
-                        src: "/images/andrew-selena-finish-day-1.jpg",
-                        alt: "Andrew in a yellow helmet leads Selena, who waves from her orange bike, along the beach boardwalk",
-                        caption: "Andrew and Selena crossing the Day 1 finish",
-                      },
-                    ].map((photo) => (
-                      <TsbPhotoCard
-                        key={photo.src}
-                        src={photo.src}
-                        alt={photo.alt}
-                        caption={photo.caption}
-                        label="Day 1"
-                        aspectClassName="aspect-[3/4]"
-                        positionClassName="object-[center_70%]"
-                      />
                     ))}
                   </div>
 
