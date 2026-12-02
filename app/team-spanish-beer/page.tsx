@@ -9,7 +9,6 @@ import { Bike, Heart, Users, ExternalLink, MapPin, Calendar, Info } from 'lucide
 import { useEffect } from "react"
 import { BackToTopButton } from "@/components/back-to-top-button"
 import { SocialMediaLinks } from "@/components/social-media-links"
-import { TeamSpanishBeerPassport } from "@/components/team-spanish-beer-passport"
 import { TsbPhotoAlbum } from "@/components/tsb-photo-album"
 
 export default function TeamSpanishBeer() {
@@ -67,14 +66,10 @@ export default function TeamSpanishBeer() {
             className="pointer-events-none absolute inset-x-0 top-0 h-1/2 bg-[radial-gradient(60%_60%_at_50%_0%,rgba(249,115,22,0.14),transparent_70%)]"
           />
 
-          <div className="relative mx-auto max-w-5xl px-6 pt-16 pb-24 sm:pt-20">
+          <div className="relative mx-auto max-w-5xl px-6 pt-16 pb-8 sm:pt-20">
             <div className="tsb-hero-fade text-center">
-              <span className="inline-block text-xs font-semibold uppercase tracking-[0.25em] text-orange-400/90">
-                The Other Side of MS
-              </span>
-              <h1 className="mt-4 text-balance text-4xl font-semibold leading-[1.1] tracking-tight text-white sm:text-5xl lg:text-6xl">
-                Team Spanish Beer
-                <span className="mt-2 block text-orange-500">Passport Cyclists</span>
+              <h1 className="text-balance text-4xl font-semibold leading-[1.1] tracking-tight text-white sm:text-5xl lg:text-6xl">
+                TEA<span className="text-orange-500">M</span> <span className="text-orange-500">S</span>PANISH BEER
               </h1>
               <p className="mx-auto mt-6 max-w-xl text-pretty text-base leading-relaxed text-neutral-400 sm:text-lg">
                 Riding together across the country to end MS — 100% of every donation goes directly to the National
@@ -83,20 +78,20 @@ export default function TeamSpanishBeer() {
             </div>
 
             {/* Focal image — black background blends into the page via screen blend + edge fade */}
-            <figure className="tsb-hero-image-fade tsb-hero-image relative mx-auto mt-12 w-full max-w-3xl -mb-12">
+            <figure className="tsb-hero-image-fade tsb-hero-image relative mx-auto mt-10 w-full max-w-3xl">
               <img
-                src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/TSB-ObbAELza6xA9Fd1zUOtfe2INuszMBc.jpg"
-                alt="Team Spanish Beer cyclists in their team jerseys"
-                className="block w-full object-cover mix-blend-screen"
+                src="/images/cts-2026-12.jpg"
+                alt="Team Spanish Beer cyclists celebrating together in their team jerseys at Bike MS: Cycle to the Shore 2026"
+                className="block w-full object-cover"
               />
             </figure>
           </div>
         </section>
 
-        <div className="container mx-auto px-4 pt-16 pb-6">
+        <div className="container mx-auto px-4 pt-8 pb-6">
           <div className="max-w-4xl mx-auto space-y-6">
             {/* Our Mission Section */}
-            <section className="py-6">
+            <section>
               <div className="container mx-auto px-4">
                 <h2 className="text-3xl font-bold text-primary mb-4">Team Spanish Beer</h2>
                 <div className="prose max-w-none">
@@ -119,27 +114,19 @@ export default function TeamSpanishBeer() {
               </div>
             </section>
 
-            <div id="donate" className="-mt-8 scroll-mt-28">
-              <TeamSpanishBeerPassport />
-            </div>
-
-            <section className="py-4">
+            <section id="donate" className="pb-4 scroll-mt-28">
               <div className="container mx-auto px-4">
                 {/* Featured Ride */}
                 <div className="max-w-2xl mx-auto">
-                  <h2 className="text-2xl md:text-3xl font-bold text-primary mb-2 text-center">Our Home Ride</h2>
-                  <p className="text-gray-600 text-center mb-6 leading-relaxed">
-  Bike MS: Cycle to the Shore is our home ride. Photos and videos from this year&apos;s ride, Oct. 3/4,
-  2026 - Daytona.
-  </p>
+                  <h2 className="text-2xl md:text-3xl font-bold text-primary mb-6 text-center">Photos from 2026 Bike MS Events</h2>
 
                   <div className="mb-8 grid grid-cols-1 gap-6 sm:grid-cols-2">
                     <TsbPhotoAlbum
                       title="Bike MS: Cycle to the Shore 2026"
                       cover={{
-                        src: "/images/tsb-finish-day-2.jpg",
-                        alt: "Team Spanish Beer riders wearing finisher medals and cheering in front of the Bike MS finish arch",
-                        caption: "Team Spanish Beer at the Day 2 finish",
+                        src: "/images/cts-2026-12.jpg",
+                        alt: "Large group of Team Spanish Beer riders cheering and giving thumbs up at dawn before the ride",
+                        caption: "Bike MS: Cycle to the Shore 2026 Team Spanish Beer",
                       }}
                       photos={[
                         {
@@ -190,6 +177,98 @@ export default function TeamSpanishBeer() {
                           alt: "Andrew in a yellow helmet leads Selena, who waves from her orange bike, along the beach boardwalk",
                           caption: "Andrew and Selena crossing the Day 1 finish",
                           positionClassName: "object-[center_70%]",
+                        },
+                        {
+                          src: "/images/cts-2026-12.jpg",
+                          alt: "Large group of Team Spanish Beer riders cheering and giving thumbs up at dawn before the ride",
+                          caption: "Bike MS: Cycle to the Shore 2026 Team Spanish Beer",
+                        },
+                        {
+                          src: "/images/cts-2026-16.jpg",
+                          alt: "Team Spanish Beer rider laughing with teammates near the orange start arch",
+                          caption: "Bike MS: Cycle to the Shore 2026 Team Spanish Beer",
+                        },
+                        {
+                          src: "/images/cts-2026-10.jpg",
+                          alt: "Team Spanish Beer rider speaking into a microphone to a crowd of cyclists",
+                          caption: "Bike MS: Cycle to the Shore 2026 Team Spanish Beer",
+                          showFullPhoto: true,
+                        },
+                        {
+                          src: "/images/cts-2026-11.jpg",
+                          alt: "Team Spanish Beer rider with an orange bike being interviewed by a TV news reporter",
+                          caption: "Bike MS: Cycle to the Shore 2026 Team Spanish Beer",
+                        },
+                        {
+                          src: "/images/cts-2026-9.jpg",
+                          alt: "Team Spanish Beer riders rolling out past the blue start arch",
+                          caption: "Bike MS: Cycle to the Shore 2026 Team Spanish Beer",
+                        },
+                        {
+                          src: "/images/cts-2026-18.jpg",
+                          alt: "Team Spanish Beer riders leaving the start area alongside other cyclists",
+                          caption: "Bike MS: Cycle to the Shore 2026 Team Spanish Beer",
+                          showFullPhoto: true,
+                        },
+                        {
+                          src: "/images/cts-2026-17.jpg",
+                          alt: "Four Team Spanish Beer riders cycling along a sidewalk lined with palm trees",
+                          caption: "Bike MS: Cycle to the Shore 2026 Team Spanish Beer",
+                        },
+                        {
+                          src: "/images/cts-2026-3.jpg",
+                          alt: "Line of Team Spanish Beer riders crossing the Bridge of Lions in St. Augustine",
+                          caption: "Bike MS: Cycle to the Shore 2026 Team Spanish Beer",
+                        },
+                        {
+                          src: "/images/cts-2026-matt-thompson.jpg",
+                          alt: "Team Spanish Beer rider waving to the camera while crossing the Bridge of Lions",
+                          caption: "Bike MS: Cycle to the Shore 2026 Team Spanish Beer",
+                        },
+                        {
+                          src: "/images/cts-2026-4.jpg",
+                          alt: "Two Team Spanish Beer riders on the bridge, one pointing and laughing and one waving",
+                          caption: "Bike MS: Cycle to the Shore 2026 Team Spanish Beer",
+                        },
+                        {
+                          src: "/images/cts-2026-6.jpg",
+                          alt: "Two Team Spanish Beer riders on the bridge, one flashing a peace sign",
+                          caption: "Bike MS: Cycle to the Shore 2026 Team Spanish Beer",
+                        },
+                        {
+                          src: "/images/cts-2026-5.jpg",
+                          alt: "Smiling Team Spanish Beer rider giving a thumbs up on the bridge",
+                          caption: "Bike MS: Cycle to the Shore 2026 Team Spanish Beer",
+                          showFullPhoto: true,
+                        },
+                        {
+                          src: "/images/cts-2026-7.jpg",
+                          alt: "Team Spanish Beer rider in a yellow helmet grinning while riding over the bridge",
+                          caption: "Bike MS: Cycle to the Shore 2026 Team Spanish Beer",
+                          showFullPhoto: true,
+                        },
+                        {
+                          src: "/images/cts-2026-8.jpg",
+                          alt: "Team Spanish Beer rider in a button-up team jersey riding over the bridge",
+                          caption: "Bike MS: Cycle to the Shore 2026 Team Spanish Beer",
+                          showFullPhoto: true,
+                        },
+                        {
+                          src: "/images/cts-2026-13.jpg",
+                          alt: "Three smiling Team Spanish Beer riders approaching the finish",
+                          caption: "Bike MS: Cycle to the Shore 2026 Team Spanish Beer",
+                        },
+                        {
+                          src: "/images/cts-2026-15.jpg",
+                          alt: "Team Spanish Beer rider smiling as he rides past the Bike MS finish banner",
+                          caption: "Bike MS: Cycle to the Shore 2026 Team Spanish Beer",
+                          showFullPhoto: true,
+                        },
+                        {
+                          src: "/images/cts-2026-14.jpg",
+                          alt: "Team Spanish Beer rider cheering and waving a towel overhead as she reaches the finish",
+                          caption: "Bike MS: Cycle to the Shore 2026 Team Spanish Beer",
+                          showFullPhoto: true,
                         },
                       ]}
                     />
@@ -294,20 +373,15 @@ export default function TeamSpanishBeer() {
                           <Calendar className="w-5 h-5 text-blue-500 flex-shrink-0" />
                           <div>
                             <p className="text-xs font-medium uppercase tracking-wide text-gray-500">Date</p>
-                            <p className="font-semibold text-gray-800">Oct 3/4, 2026</p>
+                            <p className="font-semibold text-gray-800">Oct 2/3, 2027</p>
                           </div>
                         </div>
                       </div>
                       <div className="mt-6 flex flex-col sm:flex-row items-center justify-center gap-3">
-                        <a
-                          href="https://events.nationalmssociety.org/2776"
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="inline-flex items-center justify-center gap-2 px-5 py-2.5 bg-blue-500 text-white rounded-md hover:bg-blue-600 transition-all duration-300 font-medium shadow-sm hover:shadow-md w-full sm:w-auto"
-                        >
-                          <ExternalLink className="w-5 h-5" />
-                          <span>Event Details</span>
-                        </a>
+                        <p className="inline-flex items-center justify-center gap-2 px-5 py-2.5 bg-gray-100 text-gray-700 rounded-md font-medium w-full sm:w-auto">
+                          <Calendar className="w-5 h-5" aria-hidden="true" />
+                          <span>Event Details Coming Soon</span>
+                        </p>
                       </div>
                     </div>
                   </div>
