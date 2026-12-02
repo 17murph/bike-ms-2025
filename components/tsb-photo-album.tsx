@@ -8,6 +8,7 @@ export type AlbumPhoto = {
   alt: string
   caption: string
   positionClassName?: string
+  showFullPhoto?: boolean
 }
 
 type TsbPhotoAlbumProps = {
@@ -62,7 +63,9 @@ export function TsbPhotoAlbum({ title, cover, photos }: TsbPhotoAlbumProps) {
                   alt={photo.alt}
                   loading="lazy"
                   decoding="async"
-                  className={`absolute inset-0 h-full w-full object-cover ${photo.positionClassName ?? "object-center"}`}
+                  className={`absolute inset-0 h-full w-full ${
+                    photo.showFullPhoto ? "object-contain" : `object-cover ${photo.positionClassName ?? "object-center"}`
+                  }`}
                 />
               </div>
               <figcaption className="flex-1 border-t border-gray-100 px-4 py-3 text-sm leading-relaxed text-gray-800">

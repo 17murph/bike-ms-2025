@@ -176,14 +176,14 @@ export default function TeamSpanishBeer() {
                         {
                           src: "/images/tsb-finish-day-1.jpg",
                           alt: "A young girl high-fives a Team Spanish Beer rider as the team rides along the beach boardwalk to the finish",
-                          caption: "Team Spanish Beer crossing the Day 1 finish",
-                          positionClassName: "object-[center_70%]",
+  caption: "Team Spanish Beer crossing the Day 1 finish",
+  showFullPhoto: true,
                         },
                         {
                           src: "/images/curt-selena-finish-day-1.jpg",
                           alt: "Curt pumping his fist and Selena smiling on her orange bike as they ride away from the Bike MS arch",
-                          caption: "Curt and Selena crossing the Day 1 finish",
-                          positionClassName: "object-[center_70%]",
+  caption: "Curt and Selena crossing the Day 1 finish",
+  showFullPhoto: true,
                         },
                         {
                           src: "/images/andrew-selena-finish-day-1.jpg",
