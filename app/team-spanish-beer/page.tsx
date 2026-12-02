@@ -224,10 +224,25 @@ export default function TeamSpanishBeer() {
                         },
                         {
                           src: "/images/boston-5.jpeg",
-                          alt: "Group selfie of the team in a crowded bar, one member wearing a Red Sox jersey",
-                          caption: "Boston Bike MS 2026",
-                        },
-                      ]}
+  alt: "Group selfie of the team in a crowded bar, one member wearing a Red Sox jersey",
+  caption: "Boston Bike MS 2026",
+  },
+  {
+  src: "/images/boston-6.jpeg",
+  alt: "Team riders pedaling up a misty, tree-lined road",
+  caption: "Boston Bike MS 2026",
+  },
+  {
+  src: "/images/boston-7.jpeg",
+  alt: "Five Team Spanish Beer riders standing with their bikes beside the ocean on a hazy day",
+  caption: "Boston Bike MS 2026",
+  },
+  {
+  src: "/images/boston-8.jpg",
+  alt: "Five riders rolling under the finish arch at dusk with streetlights glowing",
+  caption: "Boston Bike MS 2026",
+  },
+  ]}
                     />
                   </div>
 
