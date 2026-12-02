@@ -148,6 +148,11 @@ export default function TeamSpanishBeer() {
                           caption: "Team Spanish Beer at the Day 2 finish",
                         },
                         {
+                          src: "/images/tsb-marineland-start-2026.jpg",
+                          alt: "Eleven Team Spanish Beer riders in matching blue jerseys posing with their bikes under palm trees at the Marineland start",
+                          caption: "Team Spanish Beer, Marineland Start",
+                        },
+                        {
                           src: "/images/tsb-lifeguards-enhanced.jpg",
                           alt: "Team Spanish Beer cyclists in blue jerseys with their bikes, posing alongside Flagler Beach Rescue lifeguards in red on a beach boardwalk",
                           caption: "Part of Team Spanish Beer with the Flagler Beach Rescue Lifeguards",
