@@ -137,9 +137,9 @@ export default function TeamSpanishBeer() {
                     <TsbPhotoAlbum
                       title="Bike MS: Cycle to the Shore 2026"
                       cover={{
-                        src: "/images/tsb-finish-day-2.jpg",
-                        alt: "Team Spanish Beer riders wearing finisher medals and cheering in front of the Bike MS finish arch",
-                        caption: "Team Spanish Beer at the Day 2 finish",
+                        src: "/images/cts-2026-12.jpg",
+                        alt: "Large group of Team Spanish Beer riders cheering and giving thumbs up at dawn before the ride",
+                        caption: "Bike MS: Cycle to the Shore 2026 Team Spanish Beer",
                       }}
                       photos={[
                         {
