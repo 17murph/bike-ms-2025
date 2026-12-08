@@ -298,7 +298,7 @@ export default function BikeMS() {
           <div className="flex flex-wrap justify-center gap-4">
             {[
               { name: "Suncoast Challenge", location: "Lakewood Ranch, FL", detail: "April 10, 2027", status: "Donate", team: "Team Spanish Beer - Passport Ride", featured: false },
-              { name: "Best Dam Bike Tour", location: "Baraboo, WI", detail: "", status: "Upcoming", team: "Team CCC Passport Ride", featured: false },
+              { name: "Best Dam Bike Tour", location: "Baraboo, WI", detail: "Aug. 7/8, 2027", status: "Donate", team: "Team CCC Passport Ride", featured: false },
               { name: "Jack and Back", location: "Eagleville, TN", detail: "", status: "Upcoming", team: "The Other Side of MS Passport Ride", featured: false },
               { name: "Cycle to the Shore", location: "Daytona, FL", detail: "", status: "Upcoming", team: "Team Spanish Beer - Home Ride", featured: false },
               { name: "Bike MS: New Bern", location: "New Bern, NC", detail: "Featured Ride", status: "Coming Soon", team: "The Other Side of MS Featured Passport Ride", featured: true },
